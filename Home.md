@@ -12,4 +12,4 @@ Hi，大家好！
 
 ![image](https://github.com/user-attachments/assets/9dd9747d-fb32-4df8-bdf7-085343a67e4d)
 
-谢谢你的使用！
+二维码不定期更新，如果过期了，请持续留意。谢谢你的使用！
