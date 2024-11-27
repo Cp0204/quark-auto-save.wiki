@@ -10,6 +10,6 @@ Hi，大家好！
 
 对于希望获得使用帮助的用户，我建立了使用交流群，希望用户之间可以互助，欢迎加入：
 
-![image](https://github.com/user-attachments/assets/e1c608ab-56a5-4581-aff1-f0bd0fb01773)
+![image](https://github.com/user-attachments/assets/300e6412-2ae2-4c54-bc0b-9fa79a4634dd)
 
 二维码不定期更新，如果过期了，请持续留意。谢谢你的使用！
