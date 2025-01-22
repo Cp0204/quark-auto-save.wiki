@@ -10,8 +10,8 @@ Hi，大家好！
 
 对于希望获得使用帮助的用户，我建立了使用交流群，希望用户之间可以互助，欢迎加入：
 
-![image](https://github.com/user-attachments/assets/c4187db0-f355-498f-bce4-dc73dd50fca9)
-
-我们希望你**先搜索过 Wiki** 、**经过自身的努力尝试**，仍未找到解决办法后，再清晰地提出你的问题。
+> ![image](https://github.com/user-attachments/assets/c4187db0-f355-498f-bce4-dc73dd50fca9)
+> 
+> 提任何关于项目问题时，我们希望你**先搜索过 Wiki** 、**经过自身的努力尝试**，仍未找到解决办法后，再清晰地提出。
 
 二维码不定期更新，如果过期了，请持续留意。谢谢你的使用！
