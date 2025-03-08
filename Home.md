@@ -10,7 +10,7 @@ Hi，大家好！
 
 对于希望获得使用帮助的用户，我建立了使用交流群，希望用户之间可以互助，欢迎加入：
 
-> ![image](https://github.com/user-attachments/assets/b919ff72-6f5e-4d9b-aacd-d1d7bef85f56)
+> ![image](https://github.com/user-attachments/assets/a3272a95-d3c2-4487-9835-04585d42f3b1)
 > 
 > 提任何关于项目问题时，我们希望你**先搜索过 Wiki** 、**经过自身的努力尝试**，仍未找到解决办法后，再清晰地提出。
 
