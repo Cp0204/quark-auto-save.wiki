@@ -37,12 +37,12 @@ curl --request POST \
     "taskname": "string",
     "shareurl": "string",
     "savepath": "string",
-    // 其他添加的任务配置
+    // 其他添加的任务配置项
   }
 }
 ```
 
-## 其他原有接口：
+## 其他原有接口
 
 原用来 WebUI 使用，不一一说明，均已支持 Token 访问。
 
