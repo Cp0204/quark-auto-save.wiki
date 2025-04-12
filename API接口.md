@@ -20,10 +20,10 @@ curl --request POST \
     "taskname": "xxx",
     "shareurl": "https://pan.quark.cn/s/xxx",
     "savepath": "/xxx",
-    # 以上必须，其他参数可选
     "pattern": "(.*)\\.(mp4|mkv)",
     "replace": "",
 }'
+# taskname shareurl savepath 为必须，其他配置项可选
 ```
 
 成功响应格式：
