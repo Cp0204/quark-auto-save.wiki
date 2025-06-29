@@ -22,3 +22,5 @@
 [关于项目更新与需求处理的核心声明](https://github.com/Cp0204/quark-auto-save/wiki/关于项目更新与需求处理的核心声明)
 
 [常见报错和处理](https://github.com/Cp0204/quark-auto-save/wiki/常见报错和处理)
+
+[代码贡献说明](https://github.com/Cp0204/quark-auto-save/wiki/代码贡献说明)
