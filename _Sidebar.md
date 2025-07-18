@@ -9,6 +9,8 @@
 
 [正则处理教程](https://github.com/Cp0204/quark-auto-save/wiki/正则处理教程)
 
+[魔法匹配和魔法变量](https://github.com/Cp0204/quark-auto-save/wiki/魔法匹配和魔法变量)
+
 ## 进阶使用
 
 [CloudSaver搜索源](https://github.com/Cp0204/quark-auto-save/wiki/CloudSaver搜索源)
