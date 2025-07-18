@@ -15,6 +15,8 @@
 
 [CloudSaver搜索源](https://github.com/Cp0204/quark-auto-save/wiki/CloudSaver搜索源)
 
+[通知推送服务配置](https://github.com/Cp0204/quark-auto-save/wiki/通知推送服务配置)
+
 [API接口](https://github.com/Cp0204/quark-auto-save/wiki/API接口)
 
 [插件配置](https://github.com/Cp0204/quark-auto-save/wiki/%E6%8F%92%E4%BB%B6%E9%85%8D%E7%BD%AE)
