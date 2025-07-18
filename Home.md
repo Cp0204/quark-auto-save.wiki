@@ -10,7 +10,7 @@ Hi，大家好！
 
 对于希望获得使用帮助的用户，我建立了使用交流群，希望用户之间可以互助，欢迎加入：
 
-> ![PixPin_2025-06-20_15-47-08](https://github.com/user-attachments/assets/d0a25ad9-51d9-4f16-b550-783d8c00a640)
+> <img width="374" height="455" alt="PixPin_2025-07-18_15-27-59" src="https://github.com/user-attachments/assets/1540b521-89fd-476f-84a2-6db84e743c40" />
 > 
 > 提任何关于项目问题时，我们希望你**先搜索过 Wiki Issue** 、**经过自身的努力尝试**，仍未找到解决办法后，再清晰地提出。
 >
