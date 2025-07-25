@@ -28,3 +28,5 @@
 [常见报错和处理](https://github.com/Cp0204/quark-auto-save/wiki/常见报错和处理)
 
 [代码贡献说明](https://github.com/Cp0204/quark-auto-save/wiki/代码贡献说明)
+
+[耻辱柱](https://github.com/Cp0204/quark-auto-save/wiki/耻辱柱)
