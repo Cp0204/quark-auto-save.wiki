@@ -10,7 +10,9 @@ Hi，大家好！
 
 对于希望获得使用帮助的用户，我建立了使用交流群，希望用户之间可以互助，欢迎加入：
 
-> <img width="509" height="604" alt="PixPin_2025-07-18_19-10-42" src="https://github.com/user-attachments/assets/b84f02d4-792e-44cb-a5ae-ac895f3e8136" />
+> https://t.me/smartstrm
+>
+> 微信群满了，不好维护，弄了个tg群
 > 
 > 提任何关于项目问题时，我们希望你**先搜索过 Wiki Issue** 、**经过自身的努力尝试**，仍未找到解决办法后，再清晰地提出。
 >
