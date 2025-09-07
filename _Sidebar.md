@@ -9,6 +9,8 @@
 
 [正则处理教程](https://github.com/Cp0204/quark-auto-save/wiki/正则处理教程)
 
+[文件过滤和重命名的处理逻辑](https://github.com/Cp0204/quark-auto-save/wiki/文件过滤和重命名的处理逻辑)
+
 [魔法匹配和魔法变量](https://github.com/Cp0204/quark-auto-save/wiki/魔法匹配和魔法变量)
 
 ## 进阶使用
@@ -24,8 +26,6 @@
 ## 其他
 
 [关于项目更新与需求处理的核心声明](https://github.com/Cp0204/quark-auto-save/wiki/关于项目更新与需求处理的核心声明)
-
-[关于文件过滤和重命名的处理逻辑](https://github.com/Cp0204/quark-auto-save/wiki/关于文件过滤和重命名的处理逻辑)
 
 [常见报错和处理](https://github.com/Cp0204/quark-auto-save/wiki/常见报错和处理)
 
