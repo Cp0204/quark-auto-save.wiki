@@ -57,7 +57,7 @@ curl --request POST \
         "tasklist": [
           {
             "taskname": "测试",
-            "shareurl": "https://pan.quark.cn/s/d07a34a9c695",
+            "shareurl": "",
             "savepath": "/测试"
           }
         ]
@@ -106,3 +106,7 @@ curl --request POST \
 * [Astrbot_plugin_quarksave](https://github.com/lm379/astrbot_plugin_quarksave)
 
   AstrBot 插件，调用 quark_auto_save 实现自动转存资源到夸克网盘
+
+* [Telegram 媒体资源管理机器人](https://github.com/2beetle/tgbot)
+
+  一个功能丰富的 Telegram 机器人，专注于媒体资源管理、Emby 集成、自动下载和夸克网盘资源管理。
