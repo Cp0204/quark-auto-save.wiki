@@ -10,6 +10,8 @@ Hi，大家好！
 
 对于希望获得使用帮助的用户，我建立了使用交流群，希望用户之间可以互助，欢迎加入：
 
+项目使用问题，可以尝试在这里问AI：https://deepwiki.com/Cp0204/quark-auto-save
+
 > https://t.me/smartstrm
 >
 > 微信群满了，不好维护，弄了个tg群
