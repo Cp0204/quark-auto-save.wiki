@@ -31,4 +31,4 @@
 
 [代码贡献说明](https://github.com/Cp0204/quark-auto-save/wiki/代码贡献说明)
 
-[开源协议风波](https://github.com/Cp0204/quark-auto-save/wiki/开源协议风波)
+[👎 耻辱柱](https://github.com/Cp0204/quark-auto-save/wiki/耻辱柱)
